@@ -9,3 +9,7 @@ I have made a dialogue system and tried to use the videos Paul gave us in class 
 ## 8/12/2026 ##
 
 I have successfully followed the movement system video that Paul has made in class and understood how speed and acceleration works in unity and how different terms they are in visual code studio and  I have had some run in with errors in visual code due to spelling the were I missed spelling vector2 for victor2 which caused the difference * acceleration * to not work properly in visual code studio so I asked my classmate about the problem and they were able to detect it easily. 
+
+## 15/12/2026 ##
+
+Today I started to follow the follow camera tutorial that Paul has given us In class for one of my components but I have had trouble implementing the code so I ask one of the students to help me with writing the code they told me that they had another way of implementing it because they didn't think that the video was future proof enough so they made a wrote a function they thought was better the code they wrote was we added input actions assigned that in awake created a function called on move changed Vector2 to the read value of move and then in FixedUpdate created a local valuable called moveSpeed Times moveSpeed by direction then Rigidbody.=forceright X move speed X Time.deltatime. 
